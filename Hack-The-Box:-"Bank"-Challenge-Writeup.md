@@ -8,7 +8,7 @@ This challenge involved exploiting an SQL injection vulnerability on a bank’s 
     -Scanned the target website and found a login form vulnerable to SQL injection:
 
     'sql
-  ' OR '1'='1
+    'OR '1'='1
 
     -Bypassed the login and accessed the internal dashboard.
 
