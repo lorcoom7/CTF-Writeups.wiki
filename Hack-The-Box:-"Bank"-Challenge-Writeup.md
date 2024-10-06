@@ -30,3 +30,8 @@ This challenge involved exploiting an SQL injection vulnerability on a bank’s 
 #**Lessons Learned:**
  -SQL injection is still a major risk for web applications.
  -Secure password storage using strong hashing mechanisms is crucial to prevent credential leakage.
+
+
+![image](https://github.com/user-attachments/assets/0695db9a-4a8b-4c9d-b984-9f044b44a661)
+
+
