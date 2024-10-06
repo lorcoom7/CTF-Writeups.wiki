@@ -5,11 +5,10 @@ This challenge involved exploiting an SQL injection vulnerability on a bank’s 
 
 #Step 1: Initial Reconnaissance
 -Scanned the target website and found a login form vulnerable to SQL injection:
+ 'sql
+ 'OR '1'='1
 
-    'sql
-    'OR '1'='1
-
-    -Bypassed the login and accessed the internal dashboard.
+-Bypassed the login and accessed the internal dashboard.
 
 #Step 2: Dumping Database Information
 -Exploited the SQL injection vulnerability to dump the database using sqlmap:
