@@ -9,8 +9,8 @@ Gain access to a vulnerable Asterisk VoIP server and escalate privileges to root
 
 -Scanned the system with nmap to identify open ports:
 
-    'bash
-    'nmap -A -T4 <target_ip>
+      'bash
+      'nmap -A -T4 <target_ip>
 
 -Found multiple services, including SSH (port 22), HTTP (port 80), and Asterisk (port 5060).
 
