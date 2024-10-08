@@ -1,6 +1,6 @@
 ### Welcome to the CTF-Writeups wiki!
 
-##Hack The Box: "Beep" Challenge Writeup
+### Hack The Box: "Beep" Challenge Writeup
 #Objective:
 
 Gain access to a vulnerable Asterisk VoIP server and escalate privileges to root.
