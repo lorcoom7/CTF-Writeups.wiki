@@ -1,11 +1,11 @@
 ### Welcome to the CTF-Writeups wiki!
 
 ### Hack The Box: "Beep" Challenge Writeup
-#Objective:
+# Objective:
 
 Gain access to a vulnerable Asterisk VoIP server and escalate privileges to root.
 
-#Step 1: Scanning the Target
+# Step 1: Scanning the Target
 
 -Scanned the system with nmap to identify open ports:
 
@@ -14,7 +14,7 @@ Gain access to a vulnerable Asterisk VoIP server and escalate privileges to root
 
 -Found multiple services, including SSH (port 22), HTTP (port 80), and Asterisk (port 5060).
 
-#Step 2: Exploiting Asterisk VoIP
+# Step 2: Exploiting Asterisk VoIP
 
 -Discovered the Asterisk server was running an outdated version that was vulnerable to remote code execution.
 -Used an Asterisk-specific Metasploit module to gain a shell:
@@ -25,7 +25,7 @@ Gain access to a vulnerable Asterisk VoIP server and escalate privileges to root
     'set RHOST <target_ip>
     'exploit
 
-#Step 3: Privilege Escalation
+# Step 3: Privilege Escalation
 
 -Enumerated the system for local vulnerabilities and found a writable /etc/passwd file.
 -Added a new root user to the system by editing /etc/passwd:
@@ -35,7 +35,7 @@ Gain access to a vulnerable Asterisk VoIP server and escalate privileges to root
 
 -Logged in as the new root user.
 
-#Lessons Learned:
+# Lessons Learned:
 
 -VoIP servers can be a prime target for attackers due to misconfigurations.
 -Always secure sensitive files like /etc/passwd to prevent unauthorized modification.
